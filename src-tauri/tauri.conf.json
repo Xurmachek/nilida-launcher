@@ -63,7 +63,9 @@
     "createUpdaterArtifacts": false,
     "windows": {
       "installerIcon": "icons/icon.ico",
-      "installMode": "currentUser"
+      "nsis": {
+        "installMode": "currentUser"
+      }
     },
     "macOS": {
       "signingIdentity": "-"
