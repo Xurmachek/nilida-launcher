@@ -62,8 +62,8 @@
     "icon": ["icons/icon.icns", "icons/icon.ico", "icons/icon.png"],
     "createUpdaterArtifacts": false,
     "windows": {
-      "installerIcon": "icons/icon.ico",
       "nsis": {
+        "installerIcon": "icons/icon.ico",
         "installMode": "currentUser"
       }
     },
