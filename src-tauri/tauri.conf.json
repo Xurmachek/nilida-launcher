@@ -54,7 +54,7 @@
     "active": true,
     "targets": ["nsis", "app", "dmg", "deb", "rpm", "appimage"],
     "publisher": "Nelida",
-    "homepage": "https://github.com/Xurmachek/nelida-launcher",
+    "homepage": "https://github.com/Xurmachek/nilida-launcher",
     "copyright": "© 2026 Nelida contributors",
     "category": "Game",
     "shortDescription": "Clean Minecraft launcher",
