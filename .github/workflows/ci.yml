@@ -45,5 +45,13 @@ jobs:
         working-directory: src-tauri
         shell: bash
         run: |
-          set -o pipefail
-          cargo check --message-format short 2>&1 | tail -160
+          set +e
+          output=$(cargo check --message-format short 2>&1)
+          status=$?
+          set -e
+          printf '%s\n' "$output" | tail -160
+          if [ "$status" -ne 0 ]; then
+            diagnostic=$(printf '%s\n' "$output" | tail -80 | tr '\n' ' ' | cut -c1-6000)
+            echo "::error title=Rust compiler::$diagnostic"
+          fi
+          exit "$status"
