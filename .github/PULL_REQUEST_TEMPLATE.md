@@ -1,18 +1,5 @@
-## What and why
+## Что изменено
 
-<!-- Which problem the change solves. A link to the issue, if there is one. -->
+## Как это проверено
 
-## How you checked
-
-<!-- OS, Minecraft version and loader, scenario. For interface changes, a screenshot
-     (for theming, light and dark theme). -->
-
-## Checklist
-
-- [ ] `bun run typecheck`
-- [ ] `bun test`
-- [ ] `cargo clippy --all-targets -- -D warnings` in `src-tauri`
-- [ ] `cargo test` in `src-tauri`
-- [ ] I checked by hand and described above how
-- [ ] A screenshot is attached (for interface changes)
-- [ ] The user data format did not change, or the change is described and there is a migration
+## Риск для локальных файлов и запуска игры

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="tile" x1="70" y1="45" x2="452" y2="475" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B69CFF"/>
+      <stop offset="0.48" stop-color="#7657E8"/>
+      <stop offset="1" stop-color="#293B78"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="130" y1="110" x2="370" y2="390" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#D8FFF5"/>
+    </linearGradient>
+    <filter id="shadow" x="0" y="0" width="512" height="512" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#050711" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+  <rect x="32" y="32" width="448" height="448" rx="108" fill="url(#tile)" filter="url(#shadow)"/>
+  <path d="M32 140C32 80.477 80.477 32 140 32H372C431.523 32 480 80.477 480 140V176H32V140Z" fill="white" fill-opacity="0.12"/>
+  <path d="M32 376V420C32 479.523 80.477 528 140 528H372C431.523 528 480 479.523 480 420V376H32Z" fill="#11152B" fill-opacity="0.22"/>
+  <path d="M142 356V156H198L314 282V156H370V356H314L198 230V356H142Z" fill="url(#shine)"/>
+  <path d="M198 156L314 282V230L198 104V156Z" fill="#65D6C4" fill-opacity="0.85"/>
+  <path d="M142 356H198V296L142 240V356Z" fill="#FFFFFF" fill-opacity="0.35"/>
+  <rect x="32.75" y="32.75" width="446.5" height="446.5" rx="107.25" stroke="white" stroke-opacity="0.22" stroke-width="1.5"/>
+</svg>
