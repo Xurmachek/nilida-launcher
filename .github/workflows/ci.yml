@@ -36,7 +36,7 @@ jobs:
           - platform: Windows
             os: windows-latest
           - platform: macOS
-            os: macos-latest
+            os: macos-26-intel
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v4

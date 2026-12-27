@@ -26,7 +26,7 @@ jobs:
             artifact_name: nelida-windows
             artifact_path: src-tauri/target/release/bundle/nsis/*.exe
           - platform: macOS
-            os: macos-latest
+            os: macos-26-intel
             bundle: dmg
             artifact_name: nelida-macos
             artifact_path: src-tauri/target/release/bundle/dmg/*.dmg
